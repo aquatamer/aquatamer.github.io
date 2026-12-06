@@ -32,7 +32,7 @@ jobs:
       - name: Setup Node.js
         uses: actions/setup-node@v4
         with:
-          node-version: "24"
+          node-version: "22"
 
       - name: Build Hugo site
         run: hugo --minify
@@ -43,7 +43,7 @@ jobs:
         env:
           STATICRYPT_PASSWORD: ${{ secrets.STATICRYPT_PASSWORD }}
         run: |
-          npx staticrypt public/secret/index.html -d public/secret
+          npx staticrypt public/secret/* -r -d public/secret
 
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
