@@ -1,0 +1,12 @@
+baseURL = 'http://localhost:1313/'
+locale = 'en-us'
+title = 'Development Notes'
+theme = 'hugo-book'
+pluralizeListTitles = false
+
+
+[params]
+  BookTheme = 'dark'
+  BookSection = 'docs'
+  highlightWrap = false
+  BookToc = true
